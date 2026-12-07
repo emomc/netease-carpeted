@@ -1,0 +1,4035 @@
+{
+    "format_version": "1.21.40",
+    "emomcemclttjdt:carpeted_stairs_oak_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_oak_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_oak_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_spruce_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_spruce_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_birch_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_birch_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_jungle_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_jungle_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_acacia_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_acacia_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_oak_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_oak_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_mangrove_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_mangrove_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_cherry_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_cherry_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_bamboo_mosaic_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_bamboo_mosaic_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_crimson_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_crimson_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_warped_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_white": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_orange": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_magenta": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_light_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_yellow": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_lime": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_pink": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_light_gray": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_cyan": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_purple": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_blue": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_brown": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_green": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_red": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_slab_warped_black": {
+        "sound": "wood"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobblestone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobblestone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_cobblestone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_cobblestone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_stone_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_stone_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mossy_stone_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_smooth_red_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cut_red_sandstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_quartz_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_quartz_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_purpur_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_purpur_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_prismarine_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_prismarine_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_dark_prismarine_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_dark_prismarine_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_nether_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_nether_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_red_nether_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_red_nether_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_blackstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_blackstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_blackstone_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_blackstone_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_cobbled_deepslate_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_cobbled_deepslate_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_deepslate_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_deepslate_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_deepslate_tile_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_deepslate_tile_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_polished_tuff_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_polished_tuff_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_tuff_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_tuff_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_mud_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_mud_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_stairs_end_stone_brick_black": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_white": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_orange": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_magenta": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_light_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_yellow": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_lime": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_pink": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_light_gray": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_cyan": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_purple": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_blue": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_brown": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_green": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_red": {
+        "sound": "stone"
+    },
+    "emomcemclttjdt:carpeted_slab_end_stone_brick_black": {
+        "sound": "stone"
+    }
+}

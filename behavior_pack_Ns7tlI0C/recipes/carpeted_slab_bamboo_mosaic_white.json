@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_bamboo_mosaic_white"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_bamboo_mosaic_slab",
+        "unlock": [
+            {
+                "item": "minecraft:bamboo_mosaic_slab"
+            },
+            {
+                "item": "minecraft:white_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:bamboo_mosaic_slab"
+            },
+            {
+                "item": "minecraft:white_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_bamboo_mosaic_white",
+            "count": 1
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_stairs_smooth_red_sandstone_black"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_smooth_red_sandstone_stairs",
+        "unlock": [
+            {
+                "item": "minecraft:smooth_red_sandstone_stairs"
+            },
+            {
+                "item": "minecraft:black_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:smooth_red_sandstone_stairs"
+            },
+            {
+                "item": "minecraft:black_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_stairs_smooth_red_sandstone_black",
+            "count": 1
+        }
+    }
+}

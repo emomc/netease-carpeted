@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_stairs_jungle_blue"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_jungle_stairs",
+        "unlock": [
+            {
+                "item": "minecraft:jungle_stairs"
+            },
+            {
+                "item": "minecraft:blue_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:jungle_stairs"
+            },
+            {
+                "item": "minecraft:blue_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_stairs_jungle_blue",
+            "count": 1
+        }
+    }
+}

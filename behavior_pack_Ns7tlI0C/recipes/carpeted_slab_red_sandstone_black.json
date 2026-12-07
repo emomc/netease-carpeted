@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_red_sandstone_black"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_red_sandstone_slab",
+        "unlock": [
+            {
+                "item": "minecraft:red_sandstone_slab"
+            },
+            {
+                "item": "minecraft:black_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:red_sandstone_slab"
+            },
+            {
+                "item": "minecraft:black_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_red_sandstone_black",
+            "count": 1
+        }
+    }
+}

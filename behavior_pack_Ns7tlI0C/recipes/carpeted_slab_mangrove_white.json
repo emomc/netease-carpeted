@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_mangrove_white"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_mangrove_slab",
+        "unlock": [
+            {
+                "item": "minecraft:mangrove_slab"
+            },
+            {
+                "item": "minecraft:white_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:mangrove_slab"
+            },
+            {
+                "item": "minecraft:white_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_mangrove_white",
+            "count": 1
+        }
+    }
+}

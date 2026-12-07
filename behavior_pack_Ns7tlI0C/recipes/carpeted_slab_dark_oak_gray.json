@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_dark_oak_gray"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_dark_oak_slab",
+        "unlock": [
+            {
+                "item": "minecraft:dark_oak_slab"
+            },
+            {
+                "item": "minecraft:gray_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:dark_oak_slab"
+            },
+            {
+                "item": "minecraft:gray_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_dark_oak_gray",
+            "count": 1
+        }
+    }
+}

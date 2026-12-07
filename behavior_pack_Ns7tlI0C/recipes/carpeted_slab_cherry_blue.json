@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_cherry_blue"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_cherry_slab",
+        "unlock": [
+            {
+                "item": "minecraft:cherry_slab"
+            },
+            {
+                "item": "minecraft:blue_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:cherry_slab"
+            },
+            {
+                "item": "minecraft:blue_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_cherry_blue",
+            "count": 1
+        }
+    }
+}

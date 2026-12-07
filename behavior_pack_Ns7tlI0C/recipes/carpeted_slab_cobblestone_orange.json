@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_cobblestone_orange"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_cobblestone_slab",
+        "unlock": [
+            {
+                "item": "minecraft:cobblestone_slab"
+            },
+            {
+                "item": "minecraft:orange_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:cobblestone_slab"
+            },
+            {
+                "item": "minecraft:orange_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_cobblestone_orange",
+            "count": 1
+        }
+    }
+}

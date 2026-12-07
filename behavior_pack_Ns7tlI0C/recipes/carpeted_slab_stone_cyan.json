@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_stone_cyan"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_stone_slab",
+        "unlock": [
+            {
+                "item": "minecraft:normal_stone_slab"
+            },
+            {
+                "item": "minecraft:cyan_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:normal_stone_slab"
+            },
+            {
+                "item": "minecraft:cyan_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_stone_cyan",
+            "count": 1
+        }
+    }
+}

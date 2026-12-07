@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Carpeted 风格地毯楼梯/台阶的网易基岩版移植。",
+        "min_engine_version": [
+            1,
+            21,
+            40
+        ],
+        "name": "Carpeted 网易行为包",
+        "uuid": "fa9b5805-f7a6-46ae-95da-70f145ab0aba",
+        "version": [
+            1,
+            0,
+            6
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "91d33452-68a7-475e-850f-76647143b5c7",
+            "version": [
+                1,
+                0,
+                6
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "94b4f41b-4b28-4398-b6c0-811de445170f",
+            "version": [
+                1,
+                0,
+                6
+            ]
+        }
+    ]
+}

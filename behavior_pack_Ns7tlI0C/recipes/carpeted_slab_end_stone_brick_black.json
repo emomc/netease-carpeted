@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_end_stone_brick_black"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_end_stone_brick_slab",
+        "unlock": [
+            {
+                "item": "minecraft:end_stone_brick_slab"
+            },
+            {
+                "item": "minecraft:black_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:end_stone_brick_slab"
+            },
+            {
+                "item": "minecraft:black_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_end_stone_brick_black",
+            "count": 1
+        }
+    }
+}

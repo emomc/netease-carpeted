@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_stairs_stone_red"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_stone_stairs",
+        "unlock": [
+            {
+                "item": "minecraft:normal_stone_stairs"
+            },
+            {
+                "item": "minecraft:red_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:normal_stone_stairs"
+            },
+            {
+                "item": "minecraft:red_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_stairs_stone_red",
+            "count": 1
+        }
+    }
+}

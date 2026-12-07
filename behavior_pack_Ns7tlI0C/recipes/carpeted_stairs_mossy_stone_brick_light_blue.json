@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_stairs_mossy_stone_brick_light_blue"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_mossy_stone_brick_stairs",
+        "unlock": [
+            {
+                "item": "minecraft:mossy_stone_brick_stairs"
+            },
+            {
+                "item": "minecraft:light_blue_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:mossy_stone_brick_stairs"
+            },
+            {
+                "item": "minecraft:light_blue_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_stairs_mossy_stone_brick_light_blue",
+            "count": 1
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_cobbled_deepslate_red"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_cobbled_deepslate_slab",
+        "unlock": [
+            {
+                "item": "minecraft:cobbled_deepslate_slab"
+            },
+            {
+                "item": "minecraft:red_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:cobbled_deepslate_slab"
+            },
+            {
+                "item": "minecraft:red_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_cobbled_deepslate_red",
+            "count": 1
+        }
+    }
+}

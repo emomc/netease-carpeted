@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_stairs_oak_blue"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_oak_stairs",
+        "unlock": [
+            {
+                "item": "minecraft:oak_stairs"
+            },
+            {
+                "item": "minecraft:blue_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:oak_stairs"
+            },
+            {
+                "item": "minecraft:blue_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_stairs_oak_blue",
+            "count": 1
+        }
+    }
+}

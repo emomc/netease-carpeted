@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_bamboo_yellow"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_bamboo_slab",
+        "unlock": [
+            {
+                "item": "minecraft:bamboo_slab"
+            },
+            {
+                "item": "minecraft:yellow_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:bamboo_slab"
+            },
+            {
+                "item": "minecraft:yellow_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_bamboo_yellow",
+            "count": 1
+        }
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "category": [
+        {
+            "name": "carpeted",
+            "labelText": "itemCategory.name.carpeted",
+            "icon": "textures/ui/carpeted_tab",
+            "sort_by_identifier": false
+        }
+    ]
+}

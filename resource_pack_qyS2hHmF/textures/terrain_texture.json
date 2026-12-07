@@ -1,0 +1,558 @@
+{
+    "resource_pack_name": "carpeted_netease",
+    "texture_name": "atlas.terrain",
+    "texture_data": {
+        "emomcemclttjdt_base_stairs_oak": {
+            "textures": "textures/blocks/planks_oak"
+        },
+        "emomcemclttjdt_base_stairs_oak_top": {
+            "textures": "textures/blocks/planks_oak"
+        },
+        "emomcemclttjdt_carpet_white": {
+            "textures": "textures/blocks/wool_colored_white"
+        },
+        "emomcemclttjdt_carpet_orange": {
+            "textures": "textures/blocks/wool_colored_orange"
+        },
+        "emomcemclttjdt_carpet_magenta": {
+            "textures": "textures/blocks/wool_colored_magenta"
+        },
+        "emomcemclttjdt_carpet_light_blue": {
+            "textures": "textures/blocks/wool_colored_light_blue"
+        },
+        "emomcemclttjdt_carpet_yellow": {
+            "textures": "textures/blocks/wool_colored_yellow"
+        },
+        "emomcemclttjdt_carpet_lime": {
+            "textures": "textures/blocks/wool_colored_lime"
+        },
+        "emomcemclttjdt_carpet_pink": {
+            "textures": "textures/blocks/wool_colored_pink"
+        },
+        "emomcemclttjdt_carpet_gray": {
+            "textures": "textures/blocks/wool_colored_gray"
+        },
+        "emomcemclttjdt_carpet_light_gray": {
+            "textures": "textures/blocks/wool_colored_silver"
+        },
+        "emomcemclttjdt_carpet_cyan": {
+            "textures": "textures/blocks/wool_colored_cyan"
+        },
+        "emomcemclttjdt_carpet_purple": {
+            "textures": "textures/blocks/wool_colored_purple"
+        },
+        "emomcemclttjdt_carpet_blue": {
+            "textures": "textures/blocks/wool_colored_blue"
+        },
+        "emomcemclttjdt_carpet_brown": {
+            "textures": "textures/blocks/wool_colored_brown"
+        },
+        "emomcemclttjdt_carpet_green": {
+            "textures": "textures/blocks/wool_colored_green"
+        },
+        "emomcemclttjdt_carpet_red": {
+            "textures": "textures/blocks/wool_colored_red"
+        },
+        "emomcemclttjdt_carpet_black": {
+            "textures": "textures/blocks/wool_colored_black"
+        },
+        "emomcemclttjdt_base_slab_oak": {
+            "textures": "textures/blocks/planks_oak"
+        },
+        "emomcemclttjdt_base_slab_oak_top": {
+            "textures": "textures/blocks/planks_oak"
+        },
+        "emomcemclttjdt_base_stairs_spruce": {
+            "textures": "textures/blocks/planks_spruce"
+        },
+        "emomcemclttjdt_base_stairs_spruce_top": {
+            "textures": "textures/blocks/planks_spruce"
+        },
+        "emomcemclttjdt_base_slab_spruce": {
+            "textures": "textures/blocks/planks_spruce"
+        },
+        "emomcemclttjdt_base_slab_spruce_top": {
+            "textures": "textures/blocks/planks_spruce"
+        },
+        "emomcemclttjdt_base_stairs_birch": {
+            "textures": "textures/blocks/planks_birch"
+        },
+        "emomcemclttjdt_base_stairs_birch_top": {
+            "textures": "textures/blocks/planks_birch"
+        },
+        "emomcemclttjdt_base_slab_birch": {
+            "textures": "textures/blocks/planks_birch"
+        },
+        "emomcemclttjdt_base_slab_birch_top": {
+            "textures": "textures/blocks/planks_birch"
+        },
+        "emomcemclttjdt_base_stairs_jungle": {
+            "textures": "textures/blocks/planks_jungle"
+        },
+        "emomcemclttjdt_base_stairs_jungle_top": {
+            "textures": "textures/blocks/planks_jungle"
+        },
+        "emomcemclttjdt_base_slab_jungle": {
+            "textures": "textures/blocks/planks_jungle"
+        },
+        "emomcemclttjdt_base_slab_jungle_top": {
+            "textures": "textures/blocks/planks_jungle"
+        },
+        "emomcemclttjdt_base_stairs_acacia": {
+            "textures": "textures/blocks/planks_acacia"
+        },
+        "emomcemclttjdt_base_stairs_acacia_top": {
+            "textures": "textures/blocks/planks_acacia"
+        },
+        "emomcemclttjdt_base_slab_acacia": {
+            "textures": "textures/blocks/planks_acacia"
+        },
+        "emomcemclttjdt_base_slab_acacia_top": {
+            "textures": "textures/blocks/planks_acacia"
+        },
+        "emomcemclttjdt_base_stairs_dark_oak": {
+            "textures": "textures/blocks/planks_big_oak"
+        },
+        "emomcemclttjdt_base_stairs_dark_oak_top": {
+            "textures": "textures/blocks/planks_big_oak"
+        },
+        "emomcemclttjdt_base_slab_dark_oak": {
+            "textures": "textures/blocks/planks_big_oak"
+        },
+        "emomcemclttjdt_base_slab_dark_oak_top": {
+            "textures": "textures/blocks/planks_big_oak"
+        },
+        "emomcemclttjdt_base_stairs_mangrove": {
+            "textures": "textures/blocks/mangrove_planks"
+        },
+        "emomcemclttjdt_base_stairs_mangrove_top": {
+            "textures": "textures/blocks/mangrove_planks"
+        },
+        "emomcemclttjdt_base_slab_mangrove": {
+            "textures": "textures/blocks/mangrove_planks"
+        },
+        "emomcemclttjdt_base_slab_mangrove_top": {
+            "textures": "textures/blocks/mangrove_planks"
+        },
+        "emomcemclttjdt_base_stairs_cherry": {
+            "textures": "textures/blocks/cherry_planks"
+        },
+        "emomcemclttjdt_base_stairs_cherry_top": {
+            "textures": "textures/blocks/cherry_planks"
+        },
+        "emomcemclttjdt_base_slab_cherry": {
+            "textures": "textures/blocks/cherry_planks"
+        },
+        "emomcemclttjdt_base_slab_cherry_top": {
+            "textures": "textures/blocks/cherry_planks"
+        },
+        "emomcemclttjdt_base_stairs_bamboo": {
+            "textures": "textures/blocks/bamboo_planks"
+        },
+        "emomcemclttjdt_base_stairs_bamboo_top": {
+            "textures": "textures/blocks/bamboo_planks"
+        },
+        "emomcemclttjdt_base_slab_bamboo": {
+            "textures": "textures/blocks/bamboo_planks"
+        },
+        "emomcemclttjdt_base_slab_bamboo_top": {
+            "textures": "textures/blocks/bamboo_planks"
+        },
+        "emomcemclttjdt_base_stairs_bamboo_mosaic": {
+            "textures": "textures/blocks/bamboo_mosaic"
+        },
+        "emomcemclttjdt_base_stairs_bamboo_mosaic_top": {
+            "textures": "textures/blocks/bamboo_mosaic"
+        },
+        "emomcemclttjdt_base_slab_bamboo_mosaic": {
+            "textures": "textures/blocks/bamboo_mosaic"
+        },
+        "emomcemclttjdt_base_slab_bamboo_mosaic_top": {
+            "textures": "textures/blocks/bamboo_mosaic"
+        },
+        "emomcemclttjdt_base_stairs_crimson": {
+            "textures": "textures/blocks/huge_fungus/crimson_planks"
+        },
+        "emomcemclttjdt_base_stairs_crimson_top": {
+            "textures": "textures/blocks/huge_fungus/crimson_planks"
+        },
+        "emomcemclttjdt_base_slab_crimson": {
+            "textures": "textures/blocks/huge_fungus/crimson_planks"
+        },
+        "emomcemclttjdt_base_slab_crimson_top": {
+            "textures": "textures/blocks/huge_fungus/crimson_planks"
+        },
+        "emomcemclttjdt_base_stairs_warped": {
+            "textures": "textures/blocks/huge_fungus/warped_planks"
+        },
+        "emomcemclttjdt_base_stairs_warped_top": {
+            "textures": "textures/blocks/huge_fungus/warped_planks"
+        },
+        "emomcemclttjdt_base_slab_warped": {
+            "textures": "textures/blocks/huge_fungus/warped_planks"
+        },
+        "emomcemclttjdt_base_slab_warped_top": {
+            "textures": "textures/blocks/huge_fungus/warped_planks"
+        },
+        "emomcemclttjdt_base_stairs_stone": {
+            "textures": "textures/blocks/stone"
+        },
+        "emomcemclttjdt_base_stairs_stone_top": {
+            "textures": "textures/blocks/stone"
+        },
+        "emomcemclttjdt_base_slab_stone": {
+            "textures": "textures/blocks/stone"
+        },
+        "emomcemclttjdt_base_slab_stone_top": {
+            "textures": "textures/blocks/stone"
+        },
+        "emomcemclttjdt_base_stairs_cobblestone": {
+            "textures": "textures/blocks/cobblestone"
+        },
+        "emomcemclttjdt_base_stairs_cobblestone_top": {
+            "textures": "textures/blocks/cobblestone"
+        },
+        "emomcemclttjdt_base_slab_cobblestone": {
+            "textures": "textures/blocks/cobblestone"
+        },
+        "emomcemclttjdt_base_slab_cobblestone_top": {
+            "textures": "textures/blocks/cobblestone"
+        },
+        "emomcemclttjdt_base_stairs_mossy_cobblestone": {
+            "textures": "textures/blocks/cobblestone_mossy"
+        },
+        "emomcemclttjdt_base_stairs_mossy_cobblestone_top": {
+            "textures": "textures/blocks/cobblestone_mossy"
+        },
+        "emomcemclttjdt_base_slab_mossy_cobblestone": {
+            "textures": "textures/blocks/cobblestone_mossy"
+        },
+        "emomcemclttjdt_base_slab_mossy_cobblestone_top": {
+            "textures": "textures/blocks/cobblestone_mossy"
+        },
+        "emomcemclttjdt_base_stairs_stone_brick": {
+            "textures": "textures/blocks/stonebrick"
+        },
+        "emomcemclttjdt_base_stairs_stone_brick_top": {
+            "textures": "textures/blocks/stonebrick"
+        },
+        "emomcemclttjdt_base_slab_stone_brick": {
+            "textures": "textures/blocks/stonebrick"
+        },
+        "emomcemclttjdt_base_slab_stone_brick_top": {
+            "textures": "textures/blocks/stonebrick"
+        },
+        "emomcemclttjdt_base_stairs_mossy_stone_brick": {
+            "textures": "textures/blocks/stonebrick_mossy"
+        },
+        "emomcemclttjdt_base_stairs_mossy_stone_brick_top": {
+            "textures": "textures/blocks/stonebrick_mossy"
+        },
+        "emomcemclttjdt_base_slab_mossy_stone_brick": {
+            "textures": "textures/blocks/stonebrick_mossy"
+        },
+        "emomcemclttjdt_base_slab_mossy_stone_brick_top": {
+            "textures": "textures/blocks/stonebrick_mossy"
+        },
+        "emomcemclttjdt_base_stairs_brick": {
+            "textures": "textures/blocks/brick"
+        },
+        "emomcemclttjdt_base_stairs_brick_top": {
+            "textures": "textures/blocks/brick"
+        },
+        "emomcemclttjdt_base_slab_brick": {
+            "textures": "textures/blocks/brick"
+        },
+        "emomcemclttjdt_base_slab_brick_top": {
+            "textures": "textures/blocks/brick"
+        },
+        "emomcemclttjdt_base_stairs_sandstone": {
+            "textures": "textures/blocks/sandstone_normal"
+        },
+        "emomcemclttjdt_base_stairs_sandstone_top": {
+            "textures": "textures/blocks/sandstone_top"
+        },
+        "emomcemclttjdt_base_slab_sandstone": {
+            "textures": "textures/blocks/sandstone_normal"
+        },
+        "emomcemclttjdt_base_slab_sandstone_top": {
+            "textures": "textures/blocks/sandstone_top"
+        },
+        "emomcemclttjdt_base_stairs_smooth_sandstone": {
+            "textures": "textures/blocks/sandstone_smooth"
+        },
+        "emomcemclttjdt_base_stairs_smooth_sandstone_top": {
+            "textures": "textures/blocks/sandstone_smooth"
+        },
+        "emomcemclttjdt_base_slab_smooth_sandstone": {
+            "textures": "textures/blocks/sandstone_smooth"
+        },
+        "emomcemclttjdt_base_slab_smooth_sandstone_top": {
+            "textures": "textures/blocks/sandstone_smooth"
+        },
+        "emomcemclttjdt_base_slab_cut_sandstone": {
+            "textures": "textures/blocks/sandstone_carved"
+        },
+        "emomcemclttjdt_base_slab_cut_sandstone_top": {
+            "textures": "textures/blocks/sandstone_carved"
+        },
+        "emomcemclttjdt_base_stairs_red_sandstone": {
+            "textures": "textures/blocks/red_sandstone_normal"
+        },
+        "emomcemclttjdt_base_stairs_red_sandstone_top": {
+            "textures": "textures/blocks/red_sandstone_top"
+        },
+        "emomcemclttjdt_base_slab_red_sandstone": {
+            "textures": "textures/blocks/red_sandstone_normal"
+        },
+        "emomcemclttjdt_base_slab_red_sandstone_top": {
+            "textures": "textures/blocks/red_sandstone_top"
+        },
+        "emomcemclttjdt_base_stairs_smooth_red_sandstone": {
+            "textures": "textures/blocks/red_sandstone_smooth"
+        },
+        "emomcemclttjdt_base_stairs_smooth_red_sandstone_top": {
+            "textures": "textures/blocks/red_sandstone_smooth"
+        },
+        "emomcemclttjdt_base_slab_smooth_red_sandstone": {
+            "textures": "textures/blocks/red_sandstone_smooth"
+        },
+        "emomcemclttjdt_base_slab_smooth_red_sandstone_top": {
+            "textures": "textures/blocks/red_sandstone_smooth"
+        },
+        "emomcemclttjdt_base_slab_cut_red_sandstone": {
+            "textures": "textures/blocks/red_sandstone_carved"
+        },
+        "emomcemclttjdt_base_slab_cut_red_sandstone_top": {
+            "textures": "textures/blocks/red_sandstone_carved"
+        },
+        "emomcemclttjdt_base_stairs_quartz": {
+            "textures": "textures/blocks/quartz_block_side"
+        },
+        "emomcemclttjdt_base_stairs_quartz_top": {
+            "textures": "textures/blocks/quartz_block_top"
+        },
+        "emomcemclttjdt_base_slab_quartz": {
+            "textures": "textures/blocks/quartz_block_side"
+        },
+        "emomcemclttjdt_base_slab_quartz_top": {
+            "textures": "textures/blocks/quartz_block_top"
+        },
+        "emomcemclttjdt_base_stairs_purpur": {
+            "textures": "textures/blocks/purpur_block"
+        },
+        "emomcemclttjdt_base_stairs_purpur_top": {
+            "textures": "textures/blocks/purpur_block"
+        },
+        "emomcemclttjdt_base_slab_purpur": {
+            "textures": "textures/blocks/purpur_block"
+        },
+        "emomcemclttjdt_base_slab_purpur_top": {
+            "textures": "textures/blocks/purpur_block"
+        },
+        "emomcemclttjdt_base_stairs_prismarine": {
+            "textures": "textures/blocks/prismarine_rough"
+        },
+        "emomcemclttjdt_base_stairs_prismarine_top": {
+            "textures": "textures/blocks/prismarine_rough"
+        },
+        "emomcemclttjdt_base_slab_prismarine": {
+            "textures": "textures/blocks/prismarine_rough"
+        },
+        "emomcemclttjdt_base_slab_prismarine_top": {
+            "textures": "textures/blocks/prismarine_rough"
+        },
+        "emomcemclttjdt_base_stairs_prismarine_brick": {
+            "textures": "textures/blocks/prismarine_bricks"
+        },
+        "emomcemclttjdt_base_stairs_prismarine_brick_top": {
+            "textures": "textures/blocks/prismarine_bricks"
+        },
+        "emomcemclttjdt_base_slab_prismarine_brick": {
+            "textures": "textures/blocks/prismarine_bricks"
+        },
+        "emomcemclttjdt_base_slab_prismarine_brick_top": {
+            "textures": "textures/blocks/prismarine_bricks"
+        },
+        "emomcemclttjdt_base_stairs_dark_prismarine": {
+            "textures": "textures/blocks/prismarine_dark"
+        },
+        "emomcemclttjdt_base_stairs_dark_prismarine_top": {
+            "textures": "textures/blocks/prismarine_dark"
+        },
+        "emomcemclttjdt_base_slab_dark_prismarine": {
+            "textures": "textures/blocks/prismarine_dark"
+        },
+        "emomcemclttjdt_base_slab_dark_prismarine_top": {
+            "textures": "textures/blocks/prismarine_dark"
+        },
+        "emomcemclttjdt_base_stairs_nether_brick": {
+            "textures": "textures/blocks/nether_brick"
+        },
+        "emomcemclttjdt_base_stairs_nether_brick_top": {
+            "textures": "textures/blocks/nether_brick"
+        },
+        "emomcemclttjdt_base_slab_nether_brick": {
+            "textures": "textures/blocks/nether_brick"
+        },
+        "emomcemclttjdt_base_slab_nether_brick_top": {
+            "textures": "textures/blocks/nether_brick"
+        },
+        "emomcemclttjdt_base_stairs_red_nether_brick": {
+            "textures": "textures/blocks/red_nether_brick"
+        },
+        "emomcemclttjdt_base_stairs_red_nether_brick_top": {
+            "textures": "textures/blocks/red_nether_brick"
+        },
+        "emomcemclttjdt_base_slab_red_nether_brick": {
+            "textures": "textures/blocks/red_nether_brick"
+        },
+        "emomcemclttjdt_base_slab_red_nether_brick_top": {
+            "textures": "textures/blocks/red_nether_brick"
+        },
+        "emomcemclttjdt_base_stairs_blackstone": {
+            "textures": "textures/blocks/blackstone"
+        },
+        "emomcemclttjdt_base_stairs_blackstone_top": {
+            "textures": "textures/blocks/blackstone"
+        },
+        "emomcemclttjdt_base_slab_blackstone": {
+            "textures": "textures/blocks/blackstone"
+        },
+        "emomcemclttjdt_base_slab_blackstone_top": {
+            "textures": "textures/blocks/blackstone"
+        },
+        "emomcemclttjdt_base_stairs_polished_blackstone": {
+            "textures": "textures/blocks/polished_blackstone"
+        },
+        "emomcemclttjdt_base_stairs_polished_blackstone_top": {
+            "textures": "textures/blocks/polished_blackstone"
+        },
+        "emomcemclttjdt_base_slab_polished_blackstone": {
+            "textures": "textures/blocks/polished_blackstone"
+        },
+        "emomcemclttjdt_base_slab_polished_blackstone_top": {
+            "textures": "textures/blocks/polished_blackstone"
+        },
+        "emomcemclttjdt_base_stairs_polished_blackstone_brick": {
+            "textures": "textures/blocks/polished_blackstone_bricks"
+        },
+        "emomcemclttjdt_base_stairs_polished_blackstone_brick_top": {
+            "textures": "textures/blocks/polished_blackstone_bricks"
+        },
+        "emomcemclttjdt_base_slab_polished_blackstone_brick": {
+            "textures": "textures/blocks/polished_blackstone_bricks"
+        },
+        "emomcemclttjdt_base_slab_polished_blackstone_brick_top": {
+            "textures": "textures/blocks/polished_blackstone_bricks"
+        },
+        "emomcemclttjdt_base_stairs_cobbled_deepslate": {
+            "textures": "textures/blocks/deepslate/cobbled_deepslate"
+        },
+        "emomcemclttjdt_base_stairs_cobbled_deepslate_top": {
+            "textures": "textures/blocks/deepslate/cobbled_deepslate"
+        },
+        "emomcemclttjdt_base_slab_cobbled_deepslate": {
+            "textures": "textures/blocks/deepslate/cobbled_deepslate"
+        },
+        "emomcemclttjdt_base_slab_cobbled_deepslate_top": {
+            "textures": "textures/blocks/deepslate/cobbled_deepslate"
+        },
+        "emomcemclttjdt_base_stairs_polished_deepslate": {
+            "textures": "textures/blocks/deepslate/polished_deepslate"
+        },
+        "emomcemclttjdt_base_stairs_polished_deepslate_top": {
+            "textures": "textures/blocks/deepslate/polished_deepslate"
+        },
+        "emomcemclttjdt_base_slab_polished_deepslate": {
+            "textures": "textures/blocks/deepslate/polished_deepslate"
+        },
+        "emomcemclttjdt_base_slab_polished_deepslate_top": {
+            "textures": "textures/blocks/deepslate/polished_deepslate"
+        },
+        "emomcemclttjdt_base_stairs_deepslate_brick": {
+            "textures": "textures/blocks/deepslate/deepslate_bricks"
+        },
+        "emomcemclttjdt_base_stairs_deepslate_brick_top": {
+            "textures": "textures/blocks/deepslate/deepslate_bricks"
+        },
+        "emomcemclttjdt_base_slab_deepslate_brick": {
+            "textures": "textures/blocks/deepslate/deepslate_bricks"
+        },
+        "emomcemclttjdt_base_slab_deepslate_brick_top": {
+            "textures": "textures/blocks/deepslate/deepslate_bricks"
+        },
+        "emomcemclttjdt_base_stairs_deepslate_tile": {
+            "textures": "textures/blocks/deepslate/deepslate_tiles"
+        },
+        "emomcemclttjdt_base_stairs_deepslate_tile_top": {
+            "textures": "textures/blocks/deepslate/deepslate_tiles"
+        },
+        "emomcemclttjdt_base_slab_deepslate_tile": {
+            "textures": "textures/blocks/deepslate/deepslate_tiles"
+        },
+        "emomcemclttjdt_base_slab_deepslate_tile_top": {
+            "textures": "textures/blocks/deepslate/deepslate_tiles"
+        },
+        "emomcemclttjdt_base_stairs_tuff": {
+            "textures": "textures/blocks/tuff"
+        },
+        "emomcemclttjdt_base_stairs_tuff_top": {
+            "textures": "textures/blocks/tuff"
+        },
+        "emomcemclttjdt_base_slab_tuff": {
+            "textures": "textures/blocks/tuff"
+        },
+        "emomcemclttjdt_base_slab_tuff_top": {
+            "textures": "textures/blocks/tuff"
+        },
+        "emomcemclttjdt_base_stairs_polished_tuff": {
+            "textures": "textures/blocks/polished_tuff"
+        },
+        "emomcemclttjdt_base_stairs_polished_tuff_top": {
+            "textures": "textures/blocks/polished_tuff"
+        },
+        "emomcemclttjdt_base_slab_polished_tuff": {
+            "textures": "textures/blocks/polished_tuff"
+        },
+        "emomcemclttjdt_base_slab_polished_tuff_top": {
+            "textures": "textures/blocks/polished_tuff"
+        },
+        "emomcemclttjdt_base_stairs_tuff_brick": {
+            "textures": "textures/blocks/tuff_bricks"
+        },
+        "emomcemclttjdt_base_stairs_tuff_brick_top": {
+            "textures": "textures/blocks/tuff_bricks"
+        },
+        "emomcemclttjdt_base_slab_tuff_brick": {
+            "textures": "textures/blocks/tuff_bricks"
+        },
+        "emomcemclttjdt_base_slab_tuff_brick_top": {
+            "textures": "textures/blocks/tuff_bricks"
+        },
+        "emomcemclttjdt_base_stairs_mud_brick": {
+            "textures": "textures/blocks/mud_bricks"
+        },
+        "emomcemclttjdt_base_stairs_mud_brick_top": {
+            "textures": "textures/blocks/mud_bricks"
+        },
+        "emomcemclttjdt_base_slab_mud_brick": {
+            "textures": "textures/blocks/mud_bricks"
+        },
+        "emomcemclttjdt_base_slab_mud_brick_top": {
+            "textures": "textures/blocks/mud_bricks"
+        },
+        "emomcemclttjdt_base_stairs_end_stone_brick": {
+            "textures": "textures/blocks/end_bricks"
+        },
+        "emomcemclttjdt_base_stairs_end_stone_brick_top": {
+            "textures": "textures/blocks/end_bricks"
+        },
+        "emomcemclttjdt_base_slab_end_stone_brick": {
+            "textures": "textures/blocks/end_bricks"
+        },
+        "emomcemclttjdt_base_slab_end_stone_brick_top": {
+            "textures": "textures/blocks/end_bricks"
+        }
+    }
+}

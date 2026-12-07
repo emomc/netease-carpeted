@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_jungle_light_gray"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_jungle_slab",
+        "unlock": [
+            {
+                "item": "minecraft:jungle_slab"
+            },
+            {
+                "item": "minecraft:light_gray_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:jungle_slab"
+            },
+            {
+                "item": "minecraft:light_gray_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_jungle_light_gray",
+            "count": 1
+        }
+    }
+}

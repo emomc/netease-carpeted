@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_deepslate_tile_brown"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_deepslate_tile_slab",
+        "unlock": [
+            {
+                "item": "minecraft:deepslate_tile_slab"
+            },
+            {
+                "item": "minecraft:brown_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:deepslate_tile_slab"
+            },
+            {
+                "item": "minecraft:brown_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_deepslate_tile_brown",
+            "count": 1
+        }
+    }
+}

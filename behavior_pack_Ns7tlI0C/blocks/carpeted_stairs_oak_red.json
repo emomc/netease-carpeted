@@ -1,0 +1,363 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:block": {
+        "description": {
+            "identifier": "emomcemclttjdt:carpeted_stairs_oak_red",
+            "category": "carpeted",
+            "traits": {
+                "minecraft:placement_direction": {
+                    "enabled_states": [
+                        "minecraft:cardinal_direction"
+                    ]
+                }
+            }
+        },
+        "components": {
+            "minecraft:geometry": "geometry.emomcemclttjdt.carpeted_stairs",
+            "minecraft:material_instances": {
+                "base": {
+                    "texture": "emomcemclttjdt_base_stairs_oak",
+                    "render_method": "opaque"
+                },
+                "base_top": {
+                    "texture": "emomcemclttjdt_base_stairs_oak_top",
+                    "render_method": "opaque"
+                },
+                "carpet": {
+                    "texture": "emomcemclttjdt_carpet_red",
+                    "render_method": "opaque"
+                }
+            },
+            "minecraft:destructible_by_mining": {
+                "seconds_to_destroy": 1
+            },
+            "minecraft:destructible_by_explosion": {
+                "explosion_resistance": 3
+            },
+            "minecraft:loot": "loot_tables/blocks/carpeted_stairs_oak_red.json",
+            "netease:aabb": {
+                "collision": [
+                    {
+                        "min": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "max": [
+                            1,
+                            0.5,
+                            1
+                        ]
+                    },
+                    {
+                        "min": [
+                            0,
+                            0.5,
+                            0.5
+                        ],
+                        "max": [
+                            1,
+                            1,
+                            1
+                        ]
+                    }
+                ],
+                "clip": [
+                    {
+                        "min": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "max": [
+                            1,
+                            0.5,
+                            1
+                        ]
+                    },
+                    {
+                        "min": [
+                            0,
+                            0.5,
+                            0.5
+                        ],
+                        "max": [
+                            1,
+                            1,
+                            1
+                        ]
+                    }
+                ]
+            },
+            "netease:solid": {
+                "value": false
+            }
+        },
+        "permutations": [
+            {
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ]
+                    },
+                    "netease:aabb": {
+                        "collision": [
+                            {
+                                "min": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    0.5,
+                                    1
+                                ]
+                            },
+                            {
+                                "min": [
+                                    0,
+                                    0.5,
+                                    0.5
+                                ],
+                                "max": [
+                                    1,
+                                    1,
+                                    1
+                                ]
+                            }
+                        ],
+                        "clip": [
+                            {
+                                "min": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    0.5,
+                                    1
+                                ]
+                            },
+                            {
+                                "min": [
+                                    0,
+                                    0.5,
+                                    0.5
+                                ],
+                                "max": [
+                                    1,
+                                    1,
+                                    1
+                                ]
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            90,
+                            0
+                        ]
+                    },
+                    "netease:aabb": {
+                        "collision": [
+                            {
+                                "min": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    0.5,
+                                    1
+                                ]
+                            },
+                            {
+                                "min": [
+                                    0.5,
+                                    0.5,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    1,
+                                    1
+                                ]
+                            }
+                        ],
+                        "clip": [
+                            {
+                                "min": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    0.5,
+                                    1
+                                ]
+                            },
+                            {
+                                "min": [
+                                    0.5,
+                                    0.5,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    1,
+                                    1
+                                ]
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'north'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            180,
+                            0
+                        ]
+                    },
+                    "netease:aabb": {
+                        "collision": [
+                            {
+                                "min": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    0.5,
+                                    1
+                                ]
+                            },
+                            {
+                                "min": [
+                                    0,
+                                    0.5,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    1,
+                                    0.5
+                                ]
+                            }
+                        ],
+                        "clip": [
+                            {
+                                "min": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    0.5,
+                                    1
+                                ]
+                            },
+                            {
+                                "min": [
+                                    0,
+                                    0.5,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    1,
+                                    0.5
+                                ]
+                            }
+                        ]
+                    }
+                }
+            },
+            {
+                "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+                "components": {
+                    "minecraft:transformation": {
+                        "rotation": [
+                            0,
+                            270,
+                            0
+                        ]
+                    },
+                    "netease:aabb": {
+                        "collision": [
+                            {
+                                "min": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    0.5,
+                                    1
+                                ]
+                            },
+                            {
+                                "min": [
+                                    0,
+                                    0.5,
+                                    0
+                                ],
+                                "max": [
+                                    0.5,
+                                    1,
+                                    1
+                                ]
+                            }
+                        ],
+                        "clip": [
+                            {
+                                "min": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "max": [
+                                    1,
+                                    0.5,
+                                    1
+                                ]
+                            },
+                            {
+                                "min": [
+                                    0,
+                                    0.5,
+                                    0
+                                ],
+                                "max": [
+                                    0.5,
+                                    1,
+                                    1
+                                ]
+                            }
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+}

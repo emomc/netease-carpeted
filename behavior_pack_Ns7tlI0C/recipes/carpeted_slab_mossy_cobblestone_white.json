@@ -1,0 +1,32 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "emomcemclttjdt:recipe_carpeted_slab_mossy_cobblestone_white"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "group": "carpeted_mossy_cobblestone_slab",
+        "unlock": [
+            {
+                "item": "minecraft:mossy_cobblestone_slab"
+            },
+            {
+                "item": "minecraft:white_carpet"
+            }
+        ],
+        "ingredients": [
+            {
+                "item": "minecraft:mossy_cobblestone_slab"
+            },
+            {
+                "item": "minecraft:white_carpet"
+            }
+        ],
+        "result": {
+            "item": "emomcemclttjdt:carpeted_slab_mossy_cobblestone_white",
+            "count": 1
+        }
+    }
+}

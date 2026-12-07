@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Carpeted 风格地毯楼梯/台阶资源。",
+        "min_engine_version": [
+            1,
+            21,
+            40
+        ],
+        "name": "Carpeted 网易资源包",
+        "uuid": "94b4f41b-4b28-4398-b6c0-811de445170f",
+        "version": [
+            1,
+            0,
+            6
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "a7b140a0-6c0a-45bf-a831-c10aede870cf",
+            "version": [
+                1,
+                0,
+                6
+            ]
+        }
+    ]
+}
